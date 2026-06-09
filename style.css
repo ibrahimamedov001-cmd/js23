@@ -1,0 +1,13 @@
+ #user-profile{
+margin-left: 10%;
+margin-top: 50px;}
+#profile-country{
+margin-left: 2%;}
+#profile-img{
+border-radius: 50%;
+margin-left: 1%;}
+#user-profile p{
+    margin-left: 2%;
+}
+#profile-name{
+margin-left: 1%;}
